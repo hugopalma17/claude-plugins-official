@@ -47,11 +47,14 @@ Requires Node.js and the `canvas` native addon (automatically installed as a dep
 ## Quick Start
 
 ```bash
-# CLI
 npx h17-sspdf -s source.json -t financial -o output/report.pdf
+```
 
-# Programmatic
+```js
 const { renderDocument } = require("h17-sspdf");
+const source = require("./source.json");
+const theme = require("h17-sspdf/examples/themes/theme-financial");
+
 renderDocument({ source, theme, outputPath: "output/report.pdf" });
 ```
 
